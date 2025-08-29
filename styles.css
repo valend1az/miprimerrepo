@@ -1,0 +1,107 @@
+
+body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #c92a81;
+}
+
+.navbar-blanco {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #cccccc;
+}
+.navbar-blanco .logo { height: 40px; margin-left: 20px; }
+.navbar-blanco .logo-unpaz { height: 40px; margin-right: 20px; }
+
+.navbar-celeste {
+    background-color: #350baa;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+}
+.navbar-celeste .menu {
+    list-style: none;
+    padding: 0; margin: 0;
+    display: flex; justify-content: center;
+}
+.navbar-celeste .menu li {
+    display: inline; margin: 0 70px; cursor: pointer; color: #ffffff;
+}
+
+
+.container {
+    display: flex;
+    background-color: #5bd42b;
+    padding: 0;
+    gap: 2%;
+    height: calc(100vh - 80px - 40px); 
+    box-sizing: border-box;
+}
+
+
+.sidebar {
+    flex: 0 0 28%;
+    background-color: #e3f2fd;
+    padding: 1vw 1vw;
+    text-align: center;
+    border-right: 1px solid #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    height: 100%;
+    min-height: 0;
+}
+
+.main-content {
+    flex: 0 0 24%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2vw;
+    color:#c92a81;
+
+}
+.main-content img {
+    width: 100%;
+    max-width: 300px;
+  
+    height: auto;
+    display: block;
+}
+
+.text-content {
+    flex: 0 1 44%;
+    max-width: 640px;
+    min-width: 320px;
+    display: flex;              
+    flex-direction: column;       
+    justify-content: center;     
+    align-items: flex-start;      
+    padding: 1vw;
+    margin-bottom: 0%;
+    text-align: left;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    height: 100%;                 
+}
+.text-content p {
+    margin: 0 0 12px 0;         
+}
+
+.footer {
+    background-color: #1f720b;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+}
